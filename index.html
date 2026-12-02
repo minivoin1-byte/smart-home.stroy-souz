@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Умный контроль — СтройСоюз</title>
+  <meta name="description" content="Умный контроль инженерных систем дома: защита от протечек, управление отоплением, датчики газа и дыма и управление со смартфона. СтройСоюз, Екатеринбург.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <!-- Шрифты: Montserrat (заголовки, кнопки) и Roboto (текст) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Roboto:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== ШАПКА И МЕНЮ ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+
+      <a class="logo" href="#hero" aria-label="СтройСоюз — Умный контроль, на главную">
+        <span class="logo__mark"><img src="img/logo-mark.svg" alt="" width="19" height="18"></span>
+        <span class="logo__text">
+          <span class="logo__name">СТРОЙСОЮЗ</span>
+          <span class="logo__sub">Умный контроль</span>
+        </span>
+      </a>
+
+      <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Главное меню">
+        <a class="nav__link" href="#hero">О направлении</a>
+        <a class="nav__link" href="#features">Возможности</a>
+        <a class="nav__link" href="#packages">Пакеты</a>
+        <a class="nav__link" href="#steps">Этапы</a>
+        <a class="nav__link" href="#order">Заявка</a>
+        <a class="nav__phone" href="tel:+73433011340">+7 343 301-13-40</a>
+        <a class="btn btn--small nav__btn" href="#order">Оставить заявку</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== СЕКЦИЯ 1. О НАПРАВЛЕНИИ ===== -->
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+
+        <div class="hero__text">
+          <p class="eyebrow">Новое направление СтройСоюз</p>
+          <h1 class="hero__title">Дом под контролем,<br><span>даже когда вас нет<br>рядом</span></h1>
+          <p class="hero__lead">Датчики протечек, газа и умная автоматика отопления с управлением со смартфона. Устанавливаем, настраиваем и сопровождаем.</p>
+
+          <div class="hero__buttons">
+            <a class="btn btn--wide" href="#order">Получить консультацию</a>
+            <a class="btn btn--outline" href="#packages">Смотреть пакеты</a>
+          </div>
+
+          <ul class="stats" id="stats">
+            <li class="stats__item">
+              <span class="stats__num" data-target="150" data-suffix="+">150+</span>
+              <span class="stats__text">объектов с 2017 года</span>
+            </li>
+            <li class="stats__item">
+              <span class="stats__num" data-target="5" data-suffix=" лет">5 лет</span>
+              <span class="stats__text">гарантия на монтаж</span>
+            </li>
+            <li class="stats__item">
+              <span class="stats__num" data-target="24" data-suffix="/7">24/7</span>
+              <span class="stats__text">оповещения на телефон</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__picture">
+          <img class="hero__img" src="img/house-illustration.svg" alt="Схема дома: инженерные сети с датчиками и смартфон с уведомлением" width="472" height="383">
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== СЕКЦИЯ 2. ВОЗМОЖНОСТИ ===== -->
+    <section class="section features" id="features">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Возможности</p>
+          <h2 class="section__title">Что контролирует система</h2>
+          <p class="section__text">Четыре задачи, которые чаще всего беспокоят владельцев домов.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card reveal">
+            <img class="card__icon" src="img/icon-leak.svg" alt="" width="45" height="45">
+            <h3 class="card__title">Защита от протечек</h3>
+            <p class="card__text">Датчики воды и кран, который автоматически перекроет подачу при утечке.</p>
+          </article>
+          <article class="card reveal">
+            <img class="card__icon" src="img/icon-heating.svg" alt="" width="45" height="45">
+            <h3 class="card__title">Умное отопление</h3>
+            <p class="card__text">Температура по расписанию и из приложения: тепло к вашему приезду, экономия в отсутствие.</p>
+          </article>
+          <article class="card reveal">
+            <img class="card__icon" src="img/icon-gas.svg" alt="" width="45" height="45">
+            <h3 class="card__title">Датчики газа</h3>
+            <p class="card__text">Мгновенное оповещение на телефон и сирена в доме при опасной концентрации.</p>
+          </article>
+          <article class="card reveal">
+            <img class="card__icon" src="img/icon-phone.svg" alt="" width="45" height="45">
+            <h3 class="card__title">Управление с телефона</h3>
+            <p class="card__text">Одно приложение для всех систем: статусы, история событий и уведомления.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== СЕКЦИЯ 3. ПАКЕТЫ ===== -->
+    <section class="section packages" id="packages">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Пакеты</p>
+          <h2 class="section__title">Выберите уровень защиты</h2>
+          <p class="section__text">Стоимость ориентировочная, точный расчёт после замеров. Цена в договоре не меняется.</p>
+        </div>
+
+        <div class="plans">
+          <article class="plan reveal">
+            <h3 class="plan__name">Базовый</h3>
+            <p class="plan__price">от 19 900 ₽</p>
+            <ul class="plan__list">
+              <li>3 датчика протечки</li>
+              <li>Кран автоперекрытия воды</li>
+              <li>Уведомления на телефон</li>
+            </ul>
+            <a class="btn btn--light plan__btn" href="#order" data-plan="Базовый">Выбрать</a>
+          </article>
+
+          <article class="plan plan--accent reveal">
+            <span class="plan__badge">популярное</span>
+            <h3 class="plan__name">Комфорт</h3>
+            <p class="plan__price">от 49 900 ₽</p>
+            <ul class="plan__list">
+              <li>Всё из пакета «Базовый»</li>
+              <li>Умный термостат и автоматика котла</li>
+              <li>Расписание температуры</li>
+              <li>Приложение с историей событий</li>
+            </ul>
+            <a class="btn plan__btn" href="#order" data-plan="Комфорт">Выбрать</a>
+          </article>
+
+          <article class="plan reveal">
+            <h3 class="plan__name">Максимум</h3>
+            <p class="plan__price">от 119 900 ₽</p>
+            <ul class="plan__list">
+              <li>Всё из пакета «Комфорт»</li>
+              <li>Датчики газа и дыма с сиреной</li>
+              <li>Контроль электрощита</li>
+              <li>Сервисное обслуживание 1 год</li>
+            </ul>
+            <a class="btn btn--light plan__btn" href="#order" data-plan="Максимум">Выбрать</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== СЕКЦИЯ 4. ЭТАПЫ РАБОТЫ ===== -->
+    <section class="section steps" id="steps">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Как мы работаем</p>
+          <h2 class="section__title">От звонка до спокойствия за пять шагов</h2>
+        </div>
+
+        <div class="steps__wrap">
+        <img class="steps__line" src="img/steps-line.svg" alt="" width="895" height="6">
+        <ol class="steps__list">
+          <li class="step reveal">
+            <span class="step__num">1</span>
+            <h3 class="step__title">Консультация</h3>
+            <p class="step__text">Выезд инженера, осмотр дома и замеры. Бесплатно.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">2</span>
+            <h3 class="step__title">Проект и смета</h3>
+            <p class="step__text">Схема размещения датчиков и закрытая смета. Без доплат.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">3</span>
+            <h3 class="step__title">Монтаж</h3>
+            <p class="step__text">Устанавливаем оборудование аккуратно и в оговорённые сроки.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">4</span>
+            <h3 class="step__title">Настройка</h3>
+            <p class="step__text">Подключаем приложение, задаём сценарии, проверяем срабатывание.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">5</span>
+            <h3 class="step__title">Сопровождение</h3>
+            <p class="step__text">Гарантия, обслуживание и помощь по телефону.</p>
+          </li>
+        </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== СЕКЦИЯ 5. ЗАЯВКА ===== -->
+    <section class="section order" id="order">
+      <div class="container order__inner">
+
+        <div class="order__info reveal">
+          <p class="eyebrow">Заявка</p>
+          <h2 class="section__title">Узнайте, как защитить ваш дом</h2>
+          <p class="section__text">Оставьте контакты — инженер перезвонит в течение рабочего дня, ответит на вопросы и согласует выезд.</p>
+          <ul class="order__list">
+            <li>Бесплатный выезд и замеры</li>
+            <li>Фиксированная стоимость в договоре</li>
+            <li>Пожизненная гарантия на скрытые соединения</li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="orderForm" novalidate>
+          <div class="form__grid">
+            <div class="field">
+              <label for="name">Ваше имя</label>
+              <input type="text" id="name" name="name" placeholder="Иван" autocomplete="name">
+              <span class="field__error" id="nameError"></span>
+            </div>
+
+            <div class="field">
+              <label for="phone">Телефон</label>
+              <input type="tel" id="phone" name="phone" placeholder="+7 900 000-00-00" autocomplete="tel">
+              <span class="field__error" id="phoneError"></span>
+            </div>
+
+            <div class="field">
+              <label for="house">Тип дома</label>
+              <select id="house" name="house">
+                <option value="">Выберите</option>
+                <option value="Частный дом">Частный дом</option>
+                <option value="Коттедж в посёлке">Коттедж в посёлке</option>
+                <option value="Дача">Дача</option>
+                <option value="Другое">Другое</option>
+              </select>
+              <span class="field__error" id="houseError"></span>
+            </div>
+
+            <div class="field">
+              <label for="plan">Интересующий пакет</label>
+              <select id="plan" name="plan">
+                <option value="">Пока не знаю</option>
+                <option value="Базовый">Базовый</option>
+                <option value="Комфорт">Комфорт</option>
+                <option value="Максимум">Максимум</option>
+              </select>
+            </div>
+
+            <div class="field field--full">
+              <label for="comment">Комментарий</label>
+              <textarea id="comment" name="comment" rows="3" placeholder="Например: нужен контроль воды или отопления"></textarea>
+            </div>
+          </div>
+
+          <label class="agree">
+            <input type="checkbox" id="agree" name="agree">
+            <span>Согласен на обработку персональных данных</span>
+          </label>
+          <span class="field__error" id="agreeError"></span>
+
+          <button class="btn btn--block" type="submit">Отправить заявку</button>
+          <p class="form__ok" id="formOk" hidden>Спасибо! Заявка отправлена, мы скоро свяжемся с вами.</p>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== ФУТЕР ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <p class="footer__brand">СТРОЙСОЮЗ</p>
+        <p class="footer__text">Проектирование, строительство и обслуживание инженерных сетей</p>
+      </div>
+      <div class="footer__col">
+        <p class="footer__title">Контакты</p>
+        <p>г. Екатеринбург, ул. Карьерная, 14</p>
+        <p><a href="tel:+73433011340">+7 343 301-13-40</a></p>
+        <p><a href="mailto:stroisoiuz@bk.ru">stroisoiuz@bk.ru</a></p>
+      </div>
+      <div class="footer__col">
+        <p class="footer__title">Навигация</p>
+        <p><a href="#features">Возможности</a></p>
+        <p><a href="#packages">Пакеты</a></p>
+        <p><a href="#order">Заявка</a></p>
+      </div>
+    </div>
+    <p class="footer__copy">© <span id="year">2026</span> СтройСоюз. Учебный проект: цены и условия демонстрационные.</p>
+  </footer>
+
+  <!-- Кнопка «Наверх» (появляется при прокрутке) -->
+  <button class="to-top" id="toTop" type="button" aria-label="Наверх">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
